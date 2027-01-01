@@ -63,6 +63,8 @@ python mut_flash_tool.py --launch   # validate, then start MUT_eng.exe
 * **ISP Settings:** Flashing a 3BB restore pack will apply 3BB's default configurations (VLAN/DSL/TR-069). If you use a different ISP, reconfigure your WAN settings after logging in.
 
 ---
+https://xdaforums.com/t/solved-download-firmware.3958127/
+https://www.youtube.com/watch?v=RWMOs80_jb4
 
 ## 📄 Disclaimer
 
