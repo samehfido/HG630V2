@@ -50,6 +50,12 @@ Before starting, make sure you have the following files placed in the **same fol
 
 ---
 
+`mut_flash_tool.py` — validates the .bin/.ini (size, FIRMWARE_CRC_SUM, INI_CRC_SUM) and conf.dat, then launches MUT_eng.exe for you to pick the file:
+
+code
+python mut_flash_tool.py            # validation only (tested OK for both .bin files)
+python mut_flash_tool.py --launch   # validate, then start MUT_eng.exe
+
 ## ⚠️ Warnings & Troubleshooting
 
 * **Do NOT power off mid-flash:** Interrupting power while the LEDs are blinking can corrupt the bootloader/flash partitions and brick the device.
