@@ -1,4 +1,4 @@
-# Huawei HG630 V2 Multicast Recovery Guide (3BB Firmware)
+# Huawei HG658 V2 Multicast Recovery Guide (3BB Firmware)
 
 This guide explains how to recover a **Huawei HG630 V2** router that has been locked behind a service-center-only firmware (e.g., `HG630V2-12V100R001C36B023_main.bin` from a *"Just Service"* folder) where the web UI login credentials are unknown.
 
